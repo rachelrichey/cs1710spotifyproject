@@ -31,12 +31,12 @@ You only need Python to *rebuild* the data (see below).
 | # | Chapter | Storyboard frame | Component |
 |---|---------|------------------|-----------|
 | 1 | Two hits, fifty years apart | Hook | `charts/SongCards.jsx` |
-| 2 | How do you measure a song's mood? | Background and problem (sketch 10) | `charts/MoodMap.jsx` |
+| 2 | How do you measure a song's mood? | Background and problem (sketch 10) | `charts/MoodMap.jsx`, `charts/MeasureKey.jsx` (score key) |
 | 3 | Hits got sadder, decade by decade | Rising insight 1 | `charts/SadShareLine.jsx` |
-| 4 | It's not just which genres got popular | Rising insight 2 | `charts/GenreDumbbell.jsx` |
-| 5 | The happy corner is emptying out | Opportunity | `charts/MoodTimeMap.jsx` |
+| 4 | Newer music sounds sadder within most genres, too. | Rising insight 2 | `charts/GenreDumbbell.jsx` |
+| 5 | The happy side is emptying out | Opportunity | `charts/MoodTimeMap.jsx` |
 | 6 | Today's hit is a sad song you can dance to | Main message (sketch 7) | `charts/HitRadar.jsx` |
-| 7 | What this means | Recommendations | `charts/TakeawayCards.jsx` |
+| 7 | What this means for listeners and artists | Recommendations | `charts/TakeawayCards.jsx` |
 | 8 | Where does your music land? | Call to action | `charts/SongFinder.jsx` |
 | 9 | What does each genre sound like? | Novel view (sketch 11) | `charts/GenreBurst.jsx` |
 | 10 | Behind the data | Method | `sections/DataSection.jsx` |
@@ -74,7 +74,7 @@ Code: `src/charts/HitRadar.jsx` (scaling, toggle) and `MainChapter` in `src/sect
 | [pandas](https://pandas.pydata.org) | Cleaning, filtering and aggregating the tracks |
 | [NumPy](https://numpy.org) | Numeric helpers used by the aggregation |
 
-No other services or APIs are needed at runtime: the site is static files plus the JSON in `public/data/`.
+The site is static files plus the JSON in `public/data/`. The one outside service is [Spotify's embed player](https://developer.spotify.com/documentation/embeds) (`src/lib/spotify.js`), which the chapter 1 song cards load to play previews. It needs no account or API key; if it fails to load, the rest of the site still works.
 
 ## Data pipeline
 
@@ -113,7 +113,7 @@ src/
   components/        Scrolly (sticky chart + steps), Chapter, Nav, PlayerBar, Tooltip
   charts/            one file per visualization
   sections/          Hero, chapter text, data section
-  lib/               data loading, hooks, formatting + colour scales
+  lib/               data loading, hooks, formatting + colour scales, Spotify embed player
   styles/            global.css (design tokens), charts.css
   __tests__/         vitest
 docs/                pipeline notes, contributing guide, process-book notes, screenshots
