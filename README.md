@@ -9,7 +9,7 @@ Team: Bahar Moradi, Cate Buchan, Rachel Richey, Miles Schwab.
 
 **Live site:** https://rachelrichey.github.io/cs1710spotifyproject/
 
-![hero](docs/screenshots/01-hero.jpg)
+![hero](https://raw.githubusercontent.com/rachelrichey/cs1710spotifyproject/main/docs/screenshots/01-hero.jpg)
 
 ## Run it
 
@@ -100,7 +100,7 @@ npm run data
 npm test            # fails loudly if a headline number drifted from the process book
 ```
 
-Details, definitions and known problems: [docs/DATA_PIPELINE.md](docs/DATA_PIPELINE.md).
+Details, definitions and known problems: [docs/DATA_PIPELINE.md](https://github.com/rachelrichey/cs1710spotifyproject/blob/main/docs/DATA_PIPELINE.md).
 
 ## Project layout
 
@@ -128,4 +128,4 @@ The workflow in `.github/workflows/deploy.yml` (Node 20) runs `npm test`, builds
 
 ## Contributing
 
-See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
+See [docs/CONTRIBUTING.md](https://github.com/rachelrichey/cs1710spotifyproject/blob/main/docs/CONTRIBUTING.md).
